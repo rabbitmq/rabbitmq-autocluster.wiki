@@ -125,6 +125,11 @@ For non-autoscaling group based clusters, the following configuration demonstrat
 ].
 ```
 
+When using environment variables, the tags must be provided in JSON format:
+```
+AWS_EC2_TAGS="{\"region\": \"us-west-2\",\"service\": \"rabbitmq\"}"
+```
+
 Example Cloud-Init
 ~~~~~~~~~~~~~~~~~~
 
